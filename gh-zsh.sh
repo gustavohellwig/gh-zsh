@@ -145,6 +145,9 @@ download_file \
 
 copy_to_root
 
-msg "Installation Finished!"
-msg "Restarting your terminal"
-exec zsh -l
+msg "Installation finished!"
+if [[ -t 1 ]]; then
+    exec "$ZSH_PATH" -l </dev/tty
+else
+    msg "Open a new terminal, or run: exec zsh -l"
+fi
