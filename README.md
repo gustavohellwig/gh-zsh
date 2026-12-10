@@ -11,10 +11,10 @@ A simple script to set an awesome shell environment for Ubuntu and macOS, with:
 ## Demo
 
 Command prompt:
-![ZSH-Prompt](https://github.com/gustavohellwig/gh-zsh/blob/2e0ac65f20691f1f26e17145013e4a1260a0128e/gh-zsh-user.png)
+![ZSH-Prompt](https://raw.githubusercontent.com/gustavohellwig/gh-zsh/refs/heads/main/gh-zsh-user.png)
 
 Command prompt:
-![ZSH-Prompt](https://github.com/gustavohellwig/gh-zsh/blob/2e0ac65f20691f1f26e17145013e4a1260a0128e/gh-zsh-root.png)
+![ZSH-Prompt](https://raw.githubusercontent.com/gustavohellwig/gh-zsh/refs/heads/main/gh-zsh-root.png)
 
 ## Installation
 
