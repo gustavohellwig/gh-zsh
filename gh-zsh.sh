@@ -148,4 +148,3 @@ copy_to_root
 msg "Installation Finished!"
 msg "Restarting your terminal"
 exec zsh -l
-
