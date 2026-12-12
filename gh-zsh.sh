@@ -77,7 +77,7 @@ if [[ "$OS" == "Linux" ]]; then
     msg "Installing dependencies"
 
     sudo apt update >/dev/null 2>&1
-    sudo apt install -y zsh git curl eza net-tools gawk >/dev/null 2>&1
+    sudo apt install -y zsh git curl net-tools gawk >/dev/null 2>&1
 
     if apt-cache show bat >/dev/null 2>&1; then
         sudo apt install -y bat >/dev/null 2>&1
