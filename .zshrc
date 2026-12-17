@@ -181,7 +181,5 @@ if [[ "$(uname)" == "Darwin" ]]; then
     alias brave='open -a "Brave Browser" --args --incognito'
     alias firefox='open -a Firefox --args -private-window'
     alias python="$HOME/.pip/bin/python"
-    alias gam="$HOME/_Tools/bin/gam7/gam"
-    alias gyb="$HOME/_Tools/bin/gyb/gyb"
     cd $HOME/Downloads
 fi
